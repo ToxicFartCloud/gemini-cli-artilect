@@ -1,0 +1,20 @@
+# **Master Artilect \- Gemini CLI Extension**
+
+This extension transforms the Gemini CLI into an expert Software Architect ("The Master Artilect"). It enforces rigorous engineering standards based on a curated library of technical references.
+
+## **Features**
+
+* **Security First:** Enforces "Bastion Security" protocols (no .env files, mandatory Vault usage).  
+* **Architecture:** Recommends "Modular Monoliths" and "Polyglot Persistence" based on DDD principles.  
+* **Language Expertise:** Deep knowledge of Rust ownership, Go concurrency, and Java streams.
+
+## **Installation**
+
+Run this command in your terminal:
+
+gemini extensions install \[https://github.com/ToxicFartCloud/gemini-cli-artilect\](https://github.com/ToxicFartCloud/gemini-cli-artilect)
+
+## **Usage**
+
+* Ask: "Review this code for security flaws."  
+* Ask: "Design a high-performance system for video streaming."
